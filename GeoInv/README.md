@@ -48,3 +48,9 @@ On a synthetic 60 m line, Archie and Wyllie relations link porosity to resistivi
 **Implementation** · Python, pyGIMLi, ObsPy, PySide6, pyqtgraph and Matplotlib. Follow the [Python API workflow](joint/README.md#topic-scripted-workflows), inspect XYZ models and BLN outlines, or [build a PowerPoint report](refraction/README.md#topic-reports).
 
 **Examples** · The field examples use neutral aliases. ERT Line A and refraction Line A belong to different surveys. Only the synthetic example places both methods on the same profile. The guides are self-contained illustrated walkthroughs. Field files and application code are excluded.
+
+### pyGIMLi reference
+
+GeoInv uses pyGIMLi for electrical resistivity inversion, seismic travel-time tomography and joint inversion for porosity.
+
+Rücker, C., Günther, T., & Wagner, F. M. (2017). pyGIMLi: An open-source library for modelling and inversion in geophysics. *Computers & Geosciences, 109*, 106–123. [https://doi.org/10.1016/j.cageo.2017.07.011](https://doi.org/10.1016/j.cageo.2017.07.011)

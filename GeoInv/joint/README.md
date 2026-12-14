@@ -326,4 +326,10 @@ This map covers the complete active stage registries, including their subsidiary
 
 ---
 
+### pyGIMLi reference
+
+GeoInv uses pyGIMLi’s `JointPetroInversionManager` to fit electrical and seismic observations with a shared porosity model.
+
+Rücker, C., Günther, T., & Wagner, F. M. (2017). pyGIMLi: An open-source library for modelling and inversion in geophysics. *Computers & Geosciences, 109*, 106–123. [https://doi.org/10.1016/j.cageo.2017.07.011](https://doi.org/10.1016/j.cageo.2017.07.011)
+
 [← 02 · Electrical resistivity tomography](../ert/README.md) · [All guides](../README.md)

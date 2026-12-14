@@ -594,4 +594,10 @@ Use native views for explaining controls and numerical exports for independently
 
 ---
 
+### pyGIMLi reference
+
+GeoInv uses pyGIMLi’s `ERTManager` to invert apparent resistivity measurements and compute the model response.
+
+Rücker, C., Günther, T., & Wagner, F. M. (2017). pyGIMLi: An open-source library for modelling and inversion in geophysics. *Computers & Geosciences, 109*, 106–123. [https://doi.org/10.1016/j.cageo.2017.07.011](https://doi.org/10.1016/j.cageo.2017.07.011)
+
 [← 01 · Seismic refraction and velocity models](../refraction/README.md) · [All guides](../README.md) · [03 · Joint inversion for porosity →](../joint/README.md)

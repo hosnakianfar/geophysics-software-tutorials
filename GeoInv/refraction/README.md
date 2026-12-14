@@ -643,4 +643,10 @@ Choose one accepted interpretation and retain the evidence needed to reproduce i
 
 ---
 
+### pyGIMLi reference
+
+GeoInv uses pyGIMLi’s `TravelTimeManager` to estimate subsurface velocity from first-arrival times.
+
+Rücker, C., Günther, T., & Wagner, F. M. (2017). pyGIMLi: An open-source library for modelling and inversion in geophysics. *Computers & Geosciences, 109*, 106–123. [https://doi.org/10.1016/j.cageo.2017.07.011](https://doi.org/10.1016/j.cageo.2017.07.011)
+
 [All guides](../README.md) · [02 · Electrical resistivity tomography →](../ert/README.md)
